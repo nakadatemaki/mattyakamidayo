@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <title>抹茶は神なことを伝えたい</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div class="leaf-container"></div>
+   <!-- ✅ BGM -->
+  <audio id="bgm" src="tyanoyu/sennorikyu.mp3" autoplay loop></audio>
+
+  <!-- ✅ 音量バー -->
+  <div id="volumeBox">
+    音量
+    <input type="range" id="volume" min="0" max="1" step="0.01">
+  </div>
+
+<!-- ✅ JS -->
+  <script>
+    const bgm = document.getElementById("bgm");
+    const volumeControl = document.getElementById("volume");
+
+    // 初期音量
+    bgm.volume = 0.5;
+    volumeControl.value = 0.5;
+
+    // 音量調整
+    volumeControl.addEventListener("input", function() {
+      bgm.volume = this.value;
+    });
+
+    // モーダル制御（1回だけ表示）
+    function closeModal() {
+      document.getElementById("modal").style.display = "none";
+      localStorage.setItem("modalSeen", "yes");
+    }const clickSound = new Audio("click-sound/sound.mp3");
+
+    document.querySelectorAll("#global_navi a").forEach(link => {
+      link.addEventListener("click", function(e) {
+        e.preventDefault();
+
+        clickSound.currentTime = 0;
+        clickSound.play();
+
+        setTimeout(() => {
+          location.href = this.href;
+        }, 150);
+      });
+    });
+  </script>
+
+  <!--ヘッダー-->
+  <header>
+    <div id="header_contact"><a href="contact.html"><img src="gazou/migiue.jpg" alt="お問い合わせ"class="toiawa"></a></div>
+    <nav id="global_navi">
+      <ul>
+        <li><a href="index.html">HOME</a></li>
+        <li><a href="kyoto.html">京都の抹茶</a></li>
+        <li class="current"><a href="yamanashi.html">山梨の抹茶</a></li>
+        <li><a href="access.html">アクセス</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!--/ヘッダー-->
+
+  <!--wrapper-->
+  <div id="wrapper">
+    <!--メイン-->
+    <div id="main">
+      <div id="breadcrumb">
+        <ol>
+          <li><a href="index.html">HOME</a></li>
+          <li>山梨の抹茶</li>
+        </ol>
+      </div>
+      <div class="shop">
+  <img src="gazou/donatu.jpg">
+  <div class="text">
+    <h3>R.G.S. COFFEE CLUB</h3>
+    <p>上阿原と昭和にあるカフェです。</p>
+    <p>このアイスの下のドーナツがすごくおいしいしアイスとあっていました。</p>
+  </div>
+</div>
+
+<div class="shop">
+  <img src="gazou/late .jpg">
+  <div class="text">
+    <h3>二藍</h3>
+    <p>市川大門駅のところにあるめっちゃおしゃれなカフェです。</p>
+    <p>この抹茶ラテが甘く苦いのが苦手な人でもおいしく飲めると思います。隣のガトーショコラも美味しかったです。</p>
+  </div>
+</div>
+
+<div class="shop">
+  <img src="gazou/pafe.jpg">
+  <div class="text">
+    <h3>ふじパラノマカフェ</h3>
+    <p>河口湖にあるハーブ庭園の展望デッキにあるカフェです。</p>
+    <p>ソフトクリームに抹茶の蜜とパウダーがかかっていてちょっと抹茶は苦いですがソフトクリームのおかげでそれが緩和されています。なぜかせんべい乗ってます。</p>
+  </div>
+</div>
+    </article>
+    </div>
+    <!--/メイン-->
+
+    <!--サイド-->
+    <aside id="sidebar">
+      <section id="side_banner">
+        <h2>関連リンク</h2>
+        <ul>
+          <li><a href="#" target="_blank"><img src="gazou/mattyablog.jpg" alt="抹茶ブログ" class="pawaa"></a></li>
+          <li><a href="https://www.facebook.com/" target="_blank"><img src="gazou/banner02.jpg"
+                alt="イイネ！押してね！facebookページ"></a></li>
+        </ul>
+      </section>
+      <section id="side_contact">
+        <h2>ご予約・お問い合わせ</h2>
+        <address><alt="TEL">0120-107-929</address>
+        <p>受付時間 11:00〜13:00</p>
+        <p><a href="contact.html" class="contact_button">お問い合わせフォーム</a></p>
+      </section>
+    </aside>
+  
+    <!--/サイド-->
+  </div>
+  <!--/wrapper-->
+
+  <!--フッター-->
+  <footer>
+    <div id="footer_nav">
+      <ul>
+        <li><a href="i[].html">HOME</a></li>
+        <li><a href="kyoto.html">京都の抹茶</a></li>
+        <li><a href="yamanashi.html">山梨の抹茶</a></li>
+        <li><a href="access.html">アクセス</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+    </div>
+  </footer>
+  <!--/フッター-->
+  <script>
+const container = document.querySelector(".leaf-container");
+
+for (let i = 0; i < 15; i++) {
+  const leaf = document.createElement("div");
+  leaf.className = "leaf";
+
+  leaf.style.left = Math.random() * 100 + "%";
+  leaf.style.animationDuration = 6 + Math.random() * 6 + "s";
+  leaf.style.animationDelay = Math.random() * 5 + "s";
+
+  container.appendChild(leaf);
+}
+</script>
+
+</body>
+
+</html>

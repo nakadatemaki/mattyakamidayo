@@ -1,0 +1,651 @@
+@charset "utf-8";
+
+/* モーダル背景 */
+#modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(5px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+/* モーダル中身 */
+#modal-content {
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+}
+
+/* 音量バー */
+#volumeBox {
+  position: fixed;
+  bottom: 10px;
+  left: 10px;
+  background: rgb(199, 228, 197);
+  padding: 10px;
+  border-radius: 10px;
+}
+
+
+#main_visual img {
+  display: block;
+  margin: 0 auto;
+}
+
+#main_visual img {
+  width: 980px;   
+   max-height: 400px;
+}
+
+.toiawa {
+    width: 200px;
+    height: auto;
+}
+.pawaa {
+    width: 235px;
+    height: 100px;
+}
+.pe {
+  float: right;
+  width: 200px;
+  margin-left: 10px;
+  height: auto;
+}
+
+a { color: #489546d1; }
+a:visited { color: #75b55c; }/*visited=1回開いたところ*/
+a:hover {
+    color: #489546d1;
+    font-weight: bold;/*bold=太字*/
+    text-decoration: none;
+}
+a img { transition: opacity 0.2s linear;}
+a:hover img { opacity: 0.7; }/*opacity=透明度*/
+#main h2 {
+    font-size: 22px;
+    border: 1px solid #2a6320;
+    padding: 11px 22px;
+    border-radius: 5px;
+}
+#main h3 {
+    padding: 4px 9px 4px 14px;
+    font-size: 18px;
+    border-left: solid 3px #2a6320;
+}
+header {
+    width: 980px;
+    margin: 0 auto;/*左右中央揃え*/
+}
+header h1 {
+    float: left;/*left=右側に回り込ませる*/
+    margin: 5px 0 10px;
+}
+header #header_contact {
+    float: right;
+    margin: 35px 0 0; /*margin=中央揃え*/
+}
+#global_navi {
+    width: 980px;
+    clear: both;/*floatを打ち消す*/
+    overflow: hidden;/*はみ出た部分を隠す*/
+    margin: 16px auto;
+}
+#global_navi ul {
+    list-style: none;/*箇条書きを消す*/
+    margin: 0;
+    padding: 0;
+}
+#global_navi ul li {
+    width: 195px;
+    float: left;
+    margin-right: 1px;
+    text-align: center;/*text-align=水平*/
+}
+#global_navi ul li a{
+    display: block;
+    padding: 16px;
+    background-color: #352b23;
+    color: #fff;
+    text-decoration: none;
+    transition: background-color 0.2s linear;
+}
+#global_navi ul li a {
+    display: block;
+    padding: 16px;
+    background-color: #352b23;
+    color: #fff;
+    text-decoration: none;
+}
+#global_navi ul li.current a {
+    background-color: #c8d7ac;
+}
+#global_navi ul li a:hover {
+    background-color: #39832f;
+}
+#wrapper {/*2つのエリアを包括*/
+    width: 980px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+#main {/*左の案内講座とかの長い文章のこと*/
+    width: 730px;/*730pxで左寄せ*/
+    float: left;
+}
+#sidebar{/*関連リンクとか*/
+    width: 220px;/*220pxで右寄せ*/
+    float: right;
+}
+#side_banner { margin-bottom: 30px; }/*ご予約のところと30px開ける*/
+#side_banner h2 {
+    background-color: #716961;
+    color: #fff;
+    padding: 7px;
+    font-size: 14px;
+    text-align: center;
+}
+#side_banner ul {
+    list-style: none;
+    margin: 0;/*画像の前の点を消す*/
+    padding: 0;
+}
+#side_banner ul li { margin-bottom: 10px; }/*画像同士の間をあける*/
+#side_contact { margin-bottom: 30px; }
+#side_contact {
+    border: 1px solid #2f6e1c;/*実線で囲む*/
+    color: #000000;/*テキストの色も変える*/
+    text-align: center;
+}
+#side_contact h2 {/*お問い合わせのところ*/
+    background-color: #73b509;
+    color: #fff;
+    padding: 7px;/*中の文字のサイズを小さくする*/
+    font-size: 14px;
+}
+#side_contact address {
+    font-weight: bold;
+    font-size: 20px;
+    font-style: normal;/*斜体を解除*/
+}
+#side_contact address img {
+    vertical-align: middle;
+    margin-right: 5px;
+}
+footer {
+    background-color: #352b23;
+    text-align: center;/*フッターを真ん中に*/
+}
+footer #footer_nav {/*フッターの背景の色*/
+    background-color: #efefef;
+    padding: 10px 0;
+}footer #footer_nav ul {/*点を消す*/
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+footer #footer_nav li {/*フッターを横並びにする*/
+    display: inline;
+    border-left: solid 1px #aaa;
+    margin-left: 8px;
+    padding-left: 8px;
+    font-size: smaller;
+}
+#main_visual {
+    width: 980px;
+    height: 440px;
+    margin: 0 auto 48px;
+}
+#point { margin-bottom: 30px; }
+#point section {
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+#breadcrumb { font-size: smaller;}
+#breadcrumb {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+#breadcrumb ol li { display: inline;}
+#breadcrumb ol li::after {
+  content: ">";
+  padding-left: 7px;
+}
+#breadcrumb ol li:last-child::after { content: none;}
+
+body {
+  background: linear-gradient(135deg, #0f2f1b, #1b4d2e, #e8efe4);
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", serif;
+  color: #2c2c2c;
+  animation: fadeIn 1.2s ease;
+}
+
+@keyframes fadeIn {
+  from {opacity:0;}
+  to {opacity:1;}
+}
+
+header {
+  background: rgba(255,255,255,0.15);
+  backdrop-filter: blur(12px);
+  border-bottom: 2px solid rgba(255,255,255,0.2);
+}
+
+#global_navi ul li a {
+  border-radius: 12px;
+  margin: 3px;
+  background: rgba(0,0,0,0.7);
+  transition: all 0.3s ease;
+}
+
+#global_navi ul li a:hover {
+  transform: translateY(-5px);
+  background: linear-gradient(135deg, #4caf50, #2e7d32);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+}
+
+#global_navi ul li.current a {
+  background: linear-gradient(135deg, #81c784, #388e3c);
+}
+
+#main_visual img {
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.5);
+  transition: 0.5s;
+}
+
+#main_visual img:hover {
+  transform: scale(1.05);
+}
+
+#main section {
+  background: rgba(255,255,255,0.9);
+  padding: 20px;
+  margin-bottom: 25px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+  animation: fadeUp 0.8s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    transform: translateY(40px);
+    opacity:0;
+  }
+  to {
+    transform: translateY(0);
+    opacity:1;
+  }
+}
+
+.shop {
+  overflow: hidden;
+  margin-bottom: 20px;
+  background: rgba(255,255,255,0.92);
+  padding: 15px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  transition: all 0.3s;
+}
+
+.shop:hover {
+  transform: translateY(-5px);
+}
+
+.shop img {
+  float: left;
+  width: 200px;
+  margin-right: 15px;
+  border-radius: 12px;
+  transition: 0.4s;
+}
+
+.shop img:hover {
+  transform: scale(1.08);
+}
+
+.shop .text {
+  overflow: hidden;
+}
+
+
+#sidebar section {
+  background: rgba(255,255,255,0.95);
+  border-radius: 15px;
+  padding: 10px;
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+}
+
+#side_contact .contact_button {
+  background: white;
+  color: #2e7d32;
+  border: 2px solid #2e7d32;
+  display: inline-block;
+  padding: 8px 18px;
+  border-radius: 25px;
+  font-weight: bold;
+  transition: all 0.3s;
+}
+
+#side_contact .contact_button:hover {
+  background: #2e7d32;
+  color: white;
+  transform: scale(1.08);
+}
+
+#main h2 {
+  background: linear-gradient(90deg, #2e7d32, #a5d6a7);
+  color: white;
+  border: none;
+}
+
+#main h3 {
+  border-left: 6px solid #4caf50;
+}
+
+footer {
+  background: linear-gradient(135deg, #0f2f1b, #1b4d2e);
+  color: #fff;
+}
+
+footer a {
+  color: #c8e6c9;
+}
+
+#modal-content {
+  background: linear-gradient(135deg, #f1f8e9, #dcedc8);
+  border-radius: 20px;
+  animation: pop 0.5s ease;
+}
+
+@keyframes pop {
+  from {
+    transform: scale(0.7);
+    opacity:0;
+  }
+  to {
+    transform: scale(1);
+    opacity:1;
+  }
+}
+
+#volumeBox {
+  background: rgba(240,255,240,0.7);
+  border: 1px solid #4caf50;
+  backdrop-filter: blur(10px);
+}
+
+a {
+  transition: all 0.2s;
+}
+
+a:hover {
+  letter-spacing: 1px;
+}
+
+#main::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.shop::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+body {
+  background: #ffffff !important;
+  background-image: 
+    radial-gradient(rgba(76,175,80,0.08) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.shop {
+  overflow: hidden;
+}
+
+.shop img {
+  float: left;
+  width: 160px;
+  margin-right: 20px;
+}
+
+/* テキストを横並び */
+.shop .text {
+  overflow: hidden;
+}
+
+.shop img {
+  display: block;
+}
+
+.shop {
+  overflow: hidden;
+}
+
+/* 画像を左に固定 */
+.shop img {
+  float: left;
+  width: 160px;
+  margin-right: 20px;
+}
+
+.shop .text {
+  overflow: hidden;
+}
+
+.shop img {
+  display: block;
+}
+
+.shop {
+  overflow: hidden;
+}
+
+.shop img {
+  float: left;
+  width: 160px;
+  margin-right: 20px;
+}
+
+#entry dl {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-top: 0;
+}
+#entry dl dt,
+#entry dl dd {
+  padding: 10px;
+  border-top: 1px solid #ddd;
+}
+#entry dl dt {
+  width: 13em;
+  float: left;
+  clear: both;
+  font-weight: bold;
+}
+#entry dl dd {
+  background-color: #fff;
+  border-left: 1px solid #ddd;
+  margin-left: 13em;
+}
+#entry #name {
+  width: 15em;
+  padding: 3px;
+}
+#entry #email {
+  width: 25em;
+  padding: 3px;
+}
+#entry #category2,
+#entry #category3,
+#entry #questionnaire2
+#entry #questionnaire3 {
+  margin-left: 15px;
+}
+#entry #detail {
+  width: 34em;
+  height: 15em;
+}
+#entry #submit_button_coner {
+  text-align: center;
+}
+
+.leaf-container {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  overflow: hidden;
+
+  z-index: 0; /* ← 背景 */
+}
+
+/* コンテンツを前に */
+header,
+#wrapper,
+#main_visual,
+footer {
+  position: relative;
+  z-index: 5;
+}
+
+/* 葉っぱ */
+.leaf {
+  position: absolute;
+  top: -50px;
+  width: 15px;
+  height: 15px;
+
+  background: radial-gradient(circle, #66bb6a 40%, #2e7d32 100%);
+  border-radius: 50% 40% 60% 40%;
+
+  opacity: 0.6;
+  filter: blur(1px);
+
+  animation: flow linear infinite;
+}
+
+/* 横に流れながら落ちる */
+@keyframes flow {
+  0% {
+    transform: translate(0px, 0px) rotate(0deg);
+  }
+  100% {
+    transform: translate(120px, 100vh) rotate(360deg);
+  }
+}
+
+.leaf {
+  position: absolute;
+  top: -50px;
+  width: 20px;
+  height: 12px;
+
+  background: linear-gradient(45deg, #66bb6a, #2e7d32);
+  border-radius: 100% 0 100% 0; /* ←葉っぱの形 */
+
+  opacity: 0.7;
+  animation: flow linear infinite;
+}
+
+#main_visual p {
+  position: relative;
+}
+
+.shop {
+  border: 1px solid #e0e0e0;
+}
+
+.shop:hover {
+  box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+}
+
+body {
+  font-family: "Yu Mincho", "Hiragino Mincho ProN", serif;
+}
+
+@media screen and (max-width: 767px){
+  img {
+    max-width: 100%;
+  }
+  header,
+  #global_navi,
+  #sidebar,
+  #wrapper{width: 100%;
+  }
+  header h1 {
+    float: none;
+    text-align: center;
+  }
+  header h1 img {
+    width: 50%;
+  }
+  header #header_contact {
+    display: none;
+  }
+    #global_navi ul li {
+      width: 50%;
+      padding: 0.5px;
+      margin: 0;
+      box-sizing: border-box;
+    }
+    #global_navi ul li a {
+      margin: 0;
+    }
+    #global_navi ul li:last-child {
+      width: 100%;
+    }
+    #main {
+      width: 100%;
+      padding: 0.5%;
+      box-sizing: border-box;
+    }
+    #main figure {
+      text-align: center;
+    }
+    #main_visual {
+      width: 100%;
+      height: auto;
+    }
+    #point figure {
+      float: none;
+      margin: 0 0 11px 0;
+    }
+    #side_banner ul li {
+      text-align: center;
+      margin: 11px auto;
+    }
+    #side_contact address img {
+      width: 14px;
+      height: 20px;
+    }
+    #entry dl dt {
+      float: none;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    #entry dl dd {
+      width: 100%;
+      margin-left: 0;
+      border-left: none;
+      box-sizing: border-box;
+    }
+    #entry #name, #entry #email, #entry #interest {
+      max-width: 100%;
+    }
+    #entry #detail {
+      width: 100%;
+      box-sizing: border-box;
+    }
+  }
